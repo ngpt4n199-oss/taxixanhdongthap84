@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaxiXanhDongThap - Gọi Ngay 0935 084 804</title>
+  <meta name="description" content="TaxiXanhDongThap đưa đón tận nơi tại Cao Lãnh, Đồng Tháp & đi các tỉnh 24/7. Xe 4 chỗ, 7 chỗ đời mới, 16 chỗ hợp đồng. Hotline: 0935 084 804." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TaxiService",
+    "name": "TaxiXanhDongThap",
+    "telephone": "+84935084804",
+    "areaServed": "Cao Lãnh, Đồng Tháp",
+    "priceRange": "$$"
+  }
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: #f3f6f4; color: #112a22; line-height: 1.5; padding-bottom: 76px; }
+    a { text-decoration: none; color: inherit; }
+
+    .container { max-width: 520px; margin: 0 auto; background: #073026; color: #fff; min-height: 100vh; box-shadow: 0 8px 30px rgba(0,0,0,0.12); }
+
+    /* Header */
+    .topbar { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; background: #04211a; border-bottom: 1px solid rgba(255,255,255,0.08); position: sticky; top: 0; z-index: 50; }
+    .brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px; letter-spacing: 0.3px; }
+    .brand-dot { width: 26px; height: 26px; border-radius: 50%; background: #f5b301; color: #04211a; display: grid; place-items: center; font-weight: 900; font-size: 13px; }
+    .top-actions { display: flex; gap: 6px; }
+    .btn-mini { padding: 6px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; gap: 4px; }
+    .btn-mini-zalo { background: #0068ff; color: #fff; }
+    .btn-mini-call { background: #f5b301; color: #04211a; }
+
+    /* Hero */
+    .hero { padding: 20px 16px 18px; }
+    .badge { display: inline-block; background: rgba(46, 204, 113, 0.16); color: #6ef0a3; border: 1px solid rgba(110,240,163,0.3); padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 600; margin-bottom: 10px; }
+    .brand-label { color: #f5b301; font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
+    h1 { font-size: 24px; line-height: 1.25; margin: 6px 0 10px; font-weight: 800; }
+    .hero-desc { font-size: 13px; color: #d3e5df; margin-bottom: 16px; }
+
+    .cta-stack { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
+    .btn-lg { width: 100%; padding: 13px 16px; border-radius: 12px; font-size: 15px; font-weight: 800; text-align: center; display: flex; align-items: center; justify-content: center; gap: 8px; border: none; cursor: pointer; }
+    .btn-call { background: #f5b301; color: #04211a; }
+    .btn-zalo { background: #0068ff; color: #fff; }
+
+    /* Highlights */
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .feat { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 10px; }
+    .feat strong { display: block; font-size: 12px; color: #7af2ad; margin-bottom: 2px; }
+    .feat span { font-size: 11px; color: #cfe0da; }
+
+    /* Calculator Card */
+    .card-wrap { padding: 0 14px 20px; }
+    .calc-card { background: #fff; color: #112a22; border-radius: 16px; padding: 16px; box-shadow: 0 8px 24px rgba(0,0,0,0.18); }
+    .calc-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+    .calc-head h2 { font-size: 16px; font-weight: 800; }
+    .calc-head p { font-size: 11px; color: #5b726a; }
+    .pill-selected { background: #e8f8ef; color: #0b6b3a; font-size: 11px; font-weight: 700; padding: 4px 8px; border-radius: 999px; }
+
+    .car-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+    .car-opt { border: 1.5px solid #dce5e1; border-radius: 10px; padding: 9px 10px; cursor: pointer; background: #fff; text-align: left; }
+    .car-opt.active { border-color: #0b6b3a; background: #f0fbf5; }
+    .car-opt .name { font-size: 13px; font-weight: 700; color: #112a22; display: flex; justify-content: space-between; align-items: center; }
+    .car-opt .price { font-size: 11px; color: #526961; margin-top: 2px; }
+    .tag { font-size: 9px; font-weight: 800; padding: 2px 5px; border-radius: 4px; background: #e7f6ed; color: #0b6b3a; }
+    .tag-gold { background: #fff3cd; color: #856404; }
+
+    .trip-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 12px; }
+    .trip-btn { padding: 8px; border-radius: 8px; border: 1.5px solid #dce5e1; background: #f8faf9; font-size: 12px; font-weight: 700; color: #365047; cursor: pointer; }
+    .trip-btn.active { background: #073026; border-color: #073026; color: #fff; }
+
+    .dist-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; font-size: 12px; font-weight: 600; }
+    .dist-input { width: 84px; padding: 5px 8px; border: 1.5px solid #cbd7d2; border-radius: 8px; text-align: right; font-weight: 800; font-size: 13px; }
+    input[type="range"] { width: 100%; accent-color: #0b6b3a; margin-bottom: 8px; }
+    .quick-km { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 12px; }
+    .km-chip { padding: 6px 0; border-radius: 8px; border: 1px solid #d5e0db; background: #f5f8f6; font-size: 11px; font-weight: 700; cursor: pointer; color: #203c33; }
+    .km-chip.active { background: #073026; color: #fff; border-color: #073026; }
+
+    .result-box { background: #073026; color: #fff; border-radius: 12px; padding: 12px; }
+    .res-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
+    .res-top span { font-size: 12px; color: #b7d2c8; }
+    .res-price { font-size: 22px; font-weight: 900; color: #f5b301; }
+    .res-detail { font-size: 11px; color: #d5e6e0; margin-bottom: 10px; line-height: 1.5; }
+    .note { font-size: 10px; color: #6c827a; margin-top: 8px; text-align: center; }
+
+    /* Footer */
+    .footer { padding: 16px; text-align: center; font-size: 12px; color: #bdd4cc; border-top: 1px solid rgba(255,255,255,0.08); }
+    .footer a { color: #f5b301; font-weight: 700; }
+
+    /* Floating Bar */
+    .float-bar { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 520px; background: rgba(4, 33, 26, 0.96); padding: 10px 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; z-index: 99; border-top: 1px solid rgba(255,255,255,0.12); }
+    .float-btn { padding: 11px 10px; border-radius: 10px; text-align: center; font-weight: 800; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <div class="brand-dot">T</div>
+        <span>TaxiXanhDongThap</span>
+      </div>
+      <div class="top-actions">
+        <a class="btn-mini btn-mini-zalo" href="https://zalo.me/0935084804" target="_blank" rel="noopener">Zalo</a>
+        <a class="btn-mini btn-mini-call" href="tel:0935084804">0935 084 804</a>
+      </div>
+    </div>
+
+    <div class="hero">
+      <div class="badge">● Cao Lãnh, Đồng Tháp & đi các tỉnh - 24/7</div>
+      <div class="brand-label">TAXIXANHDONGTHAP</div>
+      <h1>Xanh Từng Cây Số – Vững Tâm Mọi Hành Trình</h1>
+      <p class="hero-desc">
+        Đưa đón tận nơi tại Cao Lãnh, Đồng Tháp và đi các tỉnh bằng xe đời mới 4 chỗ, 7 chỗ. Riêng xe 16 chỗ chỉ nhận báo giá riêng theo chuyến / hợp đồng (không chạy tính km taxi thường).
+      </p>
+
+      <div class="cta-stack">
+        <a class="btn-lg btn-call" href="tel:0935084804">📞 Gọi ngay: 0935 084 804</a>
+        <a class="btn-lg btn-zalo" href="https://zalo.me/0935084804" target="_blank" rel="noopener">💬 Zalo báo giá 24/7</a>
+      </div>
+
+      <div class="grid-2">
+        <div class="feat">
+          <strong>Xe sạch, đời mới</strong>
+          <span>Bảo dưỡng định kỳ, máy lạnh mát sâu.</span>
+        </div>
+        <div class="feat">
+          <strong>Đón đúng giờ 24/7</strong>
+          <span>Kịp chuyến bay, lịch khám bệnh.</span>
+        </div>
+        <div class="feat">
+          <strong>Cước phí minh bạch</strong>
+          <span>Ước tính rõ trước khi khởi hành.</span>
+        </div>
+        <div class="feat">
+          <strong>Tài xế bản địa</strong>
+          <span>Rành đường miền Tây &amp; TP.HCM.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-wrap">
+      <div class="calc-card">
+        <div class="calc-head">
+          <div>
+            <h2>Tính Giá Cước Nhanh</h2>
+            <p>Chọn dòng xe và số km để xem chi tiết cước</p>
+          </div>
+          <span class="pill-selected" id="selectedLabel">Xe 4 Chỗ</span>
+        </div>
+
+        <div class="car-grid">
+          <button type="button" class="car-opt active" data-type="car4">
+            <div class="name">Xe 4 Chỗ <span class="tag">4N</span></div>
+            <div class="price">15.000đ/km</div>
+          </button>
+          <button type="button" class="car-opt" data-type="car7">
+            <div class="name">Xe 7 Chỗ <span class="tag tag-gold">7N</span></div>
+            <div class="price">18.000đ/km</div>
+          </button>
+          <button type="button" class="car-opt" data-type="tour">
+            <div class="name">Tour / Đi Tỉnh <span class="tag">-30%</span></div>
+            <div class="price">10.000đ/km</div>
+          </button>
+          <button type="button" class="car-opt" data-type="car16">
+            <div class="name">Xe 16 Chỗ <span class="tag tag-gold">HĐ</span></div>
+            <div class="price">Báo giá riêng</div>
+          </button>
+        </div>
+
+        <div class="trip-toggle">
+          <button type="button" class="trip-btn active" data-trip="1">→ 1 Chiều</button>
+          <button type="button" class="trip-btn" data-trip="2">⇄ 2 Chiều (-30% chiều về)</button>
+        </div>
+
+        <div id="distanceControls">
+          <div class="dist-row">
+            <label for="kmInput">Quãng đường 1 chiều:</label>
+            <div><input type="number" id="kmInput" class="dist-input" min="1" max="1000" value="50" /> km</div>
+          </div>
+          <input type="range" id="kmRange" min="1" max="300" value="50" />
+          <div class="quick-km">
+            <button type="button" class="km-chip" data-km="10">10km</button>
+            <button type="button" class="km-chip active" data-km="50">50km</button>
+            <button type="button" class="km-chip" data-km="100">100km</button>
+            <button type="button" class="km-chip" data-km="200">200km</button>
+          </div>
+        </div>
+
+        <div class="result-box">
+          <div class="res-top">
+            <span>Ước tính cước xe</span>
+            <div class="res-price" id="totalPrice">679.000đ</div>
+          </div>
+          <div class="res-detail" id="priceDetail"></div>
+          <a class="btn-lg btn-call" href="tel:0935084804" id="bookBtn">📞 Xác nhận đặt chuyến: 0935 084 804</a>
+        </div>
+        <p class="note">* Giá trên chưa bao gồm phí cao tốc, trạm BOT và bến bãi (nếu có).</p>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div><strong>TaxiXanhDongThap</strong> – Phục vụ 24/7 tại Cao Lãnh, Đồng Tháp</div>
+      <div>Hotline: <a href="tel:0935084804">0935 084 804</a> | Zalo: <a href="https://zalo.me/0935084804" target="_blank" rel="noopener">0935 084 804</a></div>
+    </div>
+  </div>
+
+  <div class="float-bar">
+    <a class="float-btn btn-call" href="tel:0935084804">📞 0935 084 804</a>
+    <a class="float-btn btn-zalo" href="https://zalo.me/0935084804" target="_blank" rel="noopener">💬 Nhắn Zalo</a>
+  </div>
+
+  <script>
+    let currentType = 'car4';
+    let currentTrip = 1;
+    let currentKm = 50;
+
+    const kmInput = document.getElementById('kmInput');
+    const kmRange = document.getElementById('kmRange');
+    const totalPriceEl = document.getElementById('totalPrice');
+    const priceDetailEl = document.getElementById('priceDetail');
+    const selectedLabelEl = document.getElementById('selectedLabel');
+    const distanceControls = document.getElementById('distanceControls');
+
+    const formatVND = (n) => Math.round(n).toLocaleString('vi-VN') + 'đ';
+
+    function calc() {
+      if (currentType === 'car16') {
+        selectedLabelEl.textContent = 'Xe 16 Chỗ';
+        distanceControls.style.display = 'none';
+        totalPriceEl.textContent = 'Báo giá riêng';
+        priceDetailEl.innerHTML = '✓ Xe 16 chỗ chuyên hợp đồng, du lịch, cưới hỏi.<br>✓ Vui lòng gọi <strong>0935 084 804</strong> hoặc nhắn Zalo để nhận giá tốt nhất.';
+        return;
+      }
+
+      distanceControls.style.display = 'block';
+      const km = Math.max(1, parseInt(kmInput.value, 10) || 1);
+      let baseFare = 0;
+      let lines = [];
+
+      if (currentType === 'car4') {
+        selectedLabelEl.textContent = 'Xe 4 Chỗ';
+        if (km <= 1) {
+          baseFare = 10000;
+          lines.push('✓ Km đầu (mở cửa): 10.000đ');
+        } else if (km <= 28) {
+          const mid = km - 1;
+          baseFare = 10000 + mid * 15000;
+          lines.push('✓ Km đầu (mở cửa): 10.000đ');
+          lines.push(`✓ Km 02–${km} (${mid}km × 15.000đ): ${formatVND(mid * 15000)}`);
+        } else {
+          const longKm = km - 28;
+          baseFare = 10000 + 27 * 15000 + longKm * 12000;
+          lines.push('✓ Km đầu (mở cửa): 10.000đ');
+          lines.push('✓ Km 02–28 (27km × 15.000đ): 405.000đ');
+          lines.push(`✓ Từ km 29+ (${longKm}km × 12.000đ): ${formatVND(longKm * 12000)}`);
+        }
+      } else if (currentType === 'car7') {
+        selectedLabelEl.textContent = 'Xe 7 Chỗ';
+        if (km <= 1) {
+          baseFare = 15000;
+          lines.push('✓ Km đầu (mở cửa): 15.000đ');
+        } else if (km <= 28) {
+          const mid = km - 1;
+          baseFare = 15000 + mid * 18000;
+          lines.push('✓ Km đầu (mở cửa): 15.000đ');
+          lines.push(`✓ Km 02–${km} (${mid}km × 18.000đ): ${formatVND(mid * 18000)}`);
+        } else {
+          const longKm = km - 28;
+          baseFare = 15000 + 27 * 18000 + longKm * 14000;
+          lines.push('✓ Km đầu (mở cửa): 15.000đ');
+          lines.push('✓ Km 02–28 (27km × 18.000đ): 486.000đ');
+          lines.push(`✓ Từ km 29+ (${longKm}km × 14.000đ): ${formatVND(longKm * 14000)}`);
+        }
+      } else if (currentType === 'tour') {
+        selectedLabelEl.textContent = 'Tour / Đi Tỉnh';
+        baseFare = km * 10000;
+        lines.push(`✓ Giá ưu đãi đi tỉnh (${km}km × 10.000đ): ${formatVND(baseFare)}`);
+      }
+
+      let finalFare = baseFare;
+      if (currentTrip === 2) {
+        const returnFare = baseFare * 0.7;
+        finalFare = baseFare + returnFare;
+        lines.push(`✓ Chiều về giảm 30%: ${formatVND(returnFare)}`);
+      }
+
+      totalPriceEl.textContent = formatVND(finalFare);
+      priceDetailEl.innerHTML = lines.join('<br>');
+    }
+
+    document.querySelectorAll('.car-opt').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.car-opt').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentType = btn.dataset.type;
+        calc();
+      });
+    });
+
+    document.querySelectorAll('.trip-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.trip-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentTrip = parseInt(btn.dataset.trip, 10);
+        calc();
+      });
+    });
+
+    document.querySelectorAll('.km-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.km-chip').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentKm = parseInt(btn.dataset.km, 10);
+        kmInput.value = currentKm;
+        kmRange.value = Math.min(300, currentKm);
+        calc();
+      });
+    });
+
+    kmInput.addEventListener('input', () => {
+      kmRange.value = Math.min(300, kmInput.value || 1);
+      calc();
+    });
+
+    kmRange.addEventListener('input', () => {
+      kmInput.value = kmRange.value;
+      calc();
+    });
+
+    calc();
+  </script>
+</body>
+</html>
