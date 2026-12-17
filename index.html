@@ -3,114 +3,287 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TaxiXanhDongThap - Gọi Ngay 0935 084 804</title>
-  <meta name="description" content="TaxiXanhDongThap đưa đón tận nơi tại Cao Lãnh, Đồng Tháp & đi các tỉnh 24/7. Xe 4 chỗ, 7 chỗ đời mới, 16 chỗ hợp đồng. Hotline: 0935 084 804." />
+  <title>TaxiXanhDongThap – Đặt Xe Cao Lãnh, Đồng Tháp 24/7 | 0935 084 804</title>
+  <meta name="description" content="TaxiXanhDongThap đưa đón tận nơi tại Cao Lãnh, Đồng Tháp & đi các tỉnh 24/7. Đội xe đời mới: Toyota Vios 4 chỗ, Mitsubishi Xpander 7 chỗ, VinFast Limo Green 7 chỗ, xe 16 chỗ hợp đồng báo giá riêng. Hotline: 0935 084 804." />
+  <meta name="theme-color" content="#073026" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "TaxiService",
     "name": "TaxiXanhDongThap",
     "telephone": "+84935084804",
-    "areaServed": "Cao Lãnh, Đồng Tháp",
+    "areaServed": ["Cao Lãnh", "Đồng Tháp", "Cần Thơ", "TP.HCM", "Sân bay Tân Sơn Nhất"],
+    "openingHours": "Mo-Su 00:00-23:59",
     "priceRange": "$$"
   }
   </script>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { background: #f3f6f4; color: #112a22; line-height: 1.5; padding-bottom: 76px; }
-    a { text-decoration: none; color: inherit; }
+    :root {
+      --bg-dark: #073026;
+      --bg-darker: #04211a;
+      --accent: #f5b301;
+      --accent-dark: #d99c00;
+      --green: #0b6b3a;
+      --green-soft: #e8f8ef;
+      --zalo: #0068ff;
+      --text: #112a22;
+      --muted: #5b726a;
+      --border: #dce5e1;
+      --card: #ffffff;
+    }
 
-    .container { max-width: 520px; margin: 0 auto; background: #073026; color: #fff; min-height: 100vh; box-shadow: 0 8px 30px rgba(0,0,0,0.12); }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    html { scroll-behavior: smooth; }
+    body { background: #e8efec; color: var(--text); line-height: 1.5; padding-bottom: 80px; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    .app {
+      max-width: 560px;
+      margin: 0 auto;
+      background: var(--bg-dark);
+      color: #fff;
+      min-height: 100vh;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.16);
+    }
 
     /* Header */
-    .topbar { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; background: #04211a; border-bottom: 1px solid rgba(255,255,255,0.08); position: sticky; top: 0; z-index: 50; }
-    .brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px; letter-spacing: 0.3px; }
-    .brand-dot { width: 26px; height: 26px; border-radius: 50%; background: #f5b301; color: #04211a; display: grid; place-items: center; font-weight: 900; font-size: 13px; }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      background: rgba(4, 33, 26, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px; letter-spacing: 0.2px; }
+    .brand-icon {
+      width: 30px; height: 30px; border-radius: 50%;
+      background: var(--accent); color: var(--bg-darker);
+      display: grid; place-items: center; font-weight: 900; font-size: 15px;
+    }
     .top-actions { display: flex; gap: 6px; }
-    .btn-mini { padding: 6px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; gap: 4px; }
-    .btn-mini-zalo { background: #0068ff; color: #fff; }
-    .btn-mini-call { background: #f5b301; color: #04211a; }
+    .btn-mini {
+      padding: 7px 11px; border-radius: 999px;
+      font-size: 12px; font-weight: 800;
+      display: inline-flex; align-items: center; gap: 4px;
+    }
+    .btn-mini-zalo { background: var(--zalo); color: #fff; }
+    .btn-mini-call { background: var(--accent); color: var(--bg-darker); }
 
     /* Hero */
-    .hero { padding: 20px 16px 18px; }
-    .badge { display: inline-block; background: rgba(46, 204, 113, 0.16); color: #6ef0a3; border: 1px solid rgba(110,240,163,0.3); padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 600; margin-bottom: 10px; }
-    .brand-label { color: #f5b301; font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
-    h1 { font-size: 24px; line-height: 1.25; margin: 6px 0 10px; font-weight: 800; }
-    .hero-desc { font-size: 13px; color: #d3e5df; margin-bottom: 16px; }
+    .hero {
+      padding: 24px 16px 22px;
+      background: radial-gradient(circle at top right, #0e5240 0%, var(--bg-dark) 62%);
+    }
+    .status-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(46, 204, 113, 0.16); color: #7ef5af;
+      border: 1px solid rgba(126, 245, 175, 0.35);
+      padding: 5px 12px; border-radius: 999px;
+      font-size: 11px; font-weight: 700; margin-bottom: 12px;
+    }
+    .dot-live { width: 7px; height: 7px; border-radius: 50%; background: #2ecc71; box-shadow: 0 0 8px #2ecc71; }
+    .brand-kicker { color: var(--accent); font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; }
+    h1 { font-size: 27px; line-height: 1.22; margin: 6px 0 10px; font-weight: 900; }
+    .hero-desc { font-size: 13.5px; color: #d5e8e1; margin-bottom: 18px; }
 
-    .cta-stack { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
-    .btn-lg { width: 100%; padding: 13px 16px; border-radius: 12px; font-size: 15px; font-weight: 800; text-align: center; display: flex; align-items: center; justify-content: center; gap: 8px; border: none; cursor: pointer; }
-    .btn-call { background: #f5b301; color: #04211a; }
-    .btn-zalo { background: #0068ff; color: #fff; }
+    .cta-stack { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+    .btn-lg {
+      width: 100%; padding: 14px 16px; border-radius: 12px;
+      font-size: 15px; font-weight: 800; text-align: center;
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      border: none; cursor: pointer; transition: transform 0.1s ease;
+    }
+    .btn-lg:active { transform: scale(0.98); }
+    .btn-call { background: var(--accent); color: var(--bg-darker); }
+    .btn-zalo { background: var(--zalo); color: #fff; }
 
     /* Highlights */
-    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-    .feat { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 10px; }
-    .feat strong { display: block; font-size: 12px; color: #7af2ad; margin-bottom: 2px; }
-    .feat span { font-size: 11px; color: #cfe0da; }
+    .feat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .feat {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px; padding: 11px;
+    }
+    .feat strong { display: block; font-size: 12.5px; color: #7ef5af; margin-bottom: 2px; }
+    .feat span { font-size: 11.5px; color: #cfe0da; }
 
-    /* Calculator Card */
-    .card-wrap { padding: 0 14px 20px; }
-    .calc-card { background: #fff; color: #112a22; border-radius: 16px; padding: 16px; box-shadow: 0 8px 24px rgba(0,0,0,0.18); }
-    .calc-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
-    .calc-head h2 { font-size: 16px; font-weight: 800; }
-    .calc-head p { font-size: 11px; color: #5b726a; }
-    .pill-selected { background: #e8f8ef; color: #0b6b3a; font-size: 11px; font-weight: 700; padding: 4px 8px; border-radius: 999px; }
+    /* Sections */
+    .section { padding: 0 14px 18px; }
+    .card {
+      background: var(--card); color: var(--text);
+      border-radius: 18px; padding: 16px;
+      box-shadow: 0 8px 26px rgba(0, 0, 0, 0.16);
+    }
+    .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 12px; }
+    .card-head h2 { font-size: 17px; font-weight: 800; color: var(--text); }
+    .card-head p { font-size: 12px; color: var(--muted); }
+    .pill-badge {
+      background: var(--green-soft); color: var(--green);
+      font-size: 11px; font-weight: 800; padding: 4px 10px;
+      border-radius: 999px; white-space: nowrap;
+    }
 
+    /* Calculator */
     .car-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
-    .car-opt { border: 1.5px solid #dce5e1; border-radius: 10px; padding: 9px 10px; cursor: pointer; background: #fff; text-align: left; }
-    .car-opt.active { border-color: #0b6b3a; background: #f0fbf5; }
-    .car-opt .name { font-size: 13px; font-weight: 700; color: #112a22; display: flex; justify-content: space-between; align-items: center; }
-    .car-opt .price { font-size: 11px; color: #526961; margin-top: 2px; }
-    .tag { font-size: 9px; font-weight: 800; padding: 2px 5px; border-radius: 4px; background: #e7f6ed; color: #0b6b3a; }
+    .car-opt {
+      border: 1.5px solid var(--border); border-radius: 11px;
+      padding: 10px; cursor: pointer; background: #fff; text-align: left;
+      transition: all 0.15s ease;
+    }
+    .car-opt.active { border-color: var(--green); background: #f0fbf5; box-shadow: 0 0 0 2px rgba(11,107,58,0.12); }
+    .car-opt .name { font-size: 13px; font-weight: 800; color: var(--text); display: flex; justify-content: space-between; align-items: center; }
+    .car-opt .price { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+    .tag { font-size: 9.5px; font-weight: 800; padding: 2px 5px; border-radius: 4px; background: #e7f6ed; color: var(--green); }
     .tag-gold { background: #fff3cd; color: #856404; }
 
     .trip-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 12px; }
-    .trip-btn { padding: 8px; border-radius: 8px; border: 1.5px solid #dce5e1; background: #f8faf9; font-size: 12px; font-weight: 700; color: #365047; cursor: pointer; }
-    .trip-btn.active { background: #073026; border-color: #073026; color: #fff; }
+    .trip-btn {
+      padding: 9px 8px; border-radius: 9px; border: 1.5px solid var(--border);
+      background: #f8faf9; font-size: 12px; font-weight: 700; color: #365047; cursor: pointer;
+    }
+    .trip-btn.active { background: var(--bg-dark); border-color: var(--bg-dark); color: #fff; }
 
-    .dist-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; font-size: 12px; font-weight: 600; }
-    .dist-input { width: 84px; padding: 5px 8px; border: 1.5px solid #cbd7d2; border-radius: 8px; text-align: right; font-weight: 800; font-size: 13px; }
-    input[type="range"] { width: 100%; accent-color: #0b6b3a; margin-bottom: 8px; }
+    .dist-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; font-size: 12.5px; font-weight: 700; }
+    .dist-input {
+      width: 86px; padding: 6px 8px; border: 1.5px solid #cbd7d2;
+      border-radius: 8px; text-align: right; font-weight: 800; font-size: 14px; color: var(--text);
+    }
+    input[type="range"] { width: 100%; accent-color: var(--green); margin-bottom: 8px; cursor: pointer; }
     .quick-km { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 12px; }
-    .km-chip { padding: 6px 0; border-radius: 8px; border: 1px solid #d5e0db; background: #f5f8f6; font-size: 11px; font-weight: 700; cursor: pointer; color: #203c33; }
-    .km-chip.active { background: #073026; color: #fff; border-color: #073026; }
+    .km-chip {
+      padding: 7px 0; border-radius: 8px; border: 1px solid #d5e0db;
+      background: #f5f8f6; font-size: 11.5px; font-weight: 700; cursor: pointer; color: #203c33;
+    }
+    .km-chip.active { background: var(--bg-dark); color: #fff; border-color: var(--bg-dark); }
 
-    .result-box { background: #073026; color: #fff; border-radius: 12px; padding: 12px; }
+    .result-box { background: var(--bg-dark); color: #fff; border-radius: 13px; padding: 14px; }
     .res-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
-    .res-top span { font-size: 12px; color: #b7d2c8; }
-    .res-price { font-size: 22px; font-weight: 900; color: #f5b301; }
-    .res-detail { font-size: 11px; color: #d5e6e0; margin-bottom: 10px; line-height: 1.5; }
-    .note { font-size: 10px; color: #6c827a; margin-top: 8px; text-align: center; }
+    .res-top span { font-size: 12.5px; color: #b7d2c8; }
+    .res-price { font-size: 25px; font-weight: 900; color: var(--accent); }
+    .res-detail { font-size: 12px; color: #d5e6e0; margin-bottom: 12px; line-height: 1.55; }
+    .note { font-size: 10.5px; color: #6c827a; margin-top: 8px; text-align: center; }
+
+    /* Fleet Showcase */
+    .fleet-list { display: flex; flex-direction: column; gap: 12px; }
+    .fleet-card {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      background: #fbfdfc;
+    }
+    .fleet-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #0d3a2e;
+      overflow: hidden;
+    }
+    .fleet-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .fleet-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(4, 33, 26, 0.88);
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(245, 179, 1, 0.4);
+    }
+    .fleet-body { padding: 12px; }
+    .fleet-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .fleet-title h3 { font-size: 15px; font-weight: 800; color: var(--bg-dark); }
+    .fleet-price { font-size: 12px; font-weight: 800; color: var(--green); background: var(--green-soft); padding: 3px 8px; border-radius: 6px; }
+    .fleet-desc { font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+    .fleet-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .btn-sm {
+      padding: 9px 10px;
+      border-radius: 9px;
+      font-size: 12.5px;
+      font-weight: 800;
+      text-align: center;
+    }
+
+    /* Routes */
+    .route-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+    .route-item {
+      background: #f4f8f6; border: 1px solid var(--border);
+      border-radius: 10px; padding: 10px; font-size: 12.5px;
+    }
+    .route-item strong { display: block; color: var(--bg-dark); margin-bottom: 2px; }
+    .route-item span { font-size: 11px; color: var(--muted); }
+
+    .area-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .area-chip {
+      background: #f1f6f4; border: 1px solid var(--border);
+      color: #203c33; font-size: 11.5px; font-weight: 600;
+      padding: 5px 10px; border-radius: 999px;
+    }
 
     /* Footer */
-    .footer { padding: 16px; text-align: center; font-size: 12px; color: #bdd4cc; border-top: 1px solid rgba(255,255,255,0.08); }
-    .footer a { color: #f5b301; font-weight: 700; }
+    .footer {
+      padding: 20px 16px 26px;
+      text-align: center;
+      font-size: 12.5px;
+      color: #c2dad1;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .footer a { color: var(--accent); font-weight: 800; }
 
-    /* Floating Bar */
-    .float-bar { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 520px; background: rgba(4, 33, 26, 0.96); padding: 10px 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; z-index: 99; border-top: 1px solid rgba(255,255,255,0.12); }
-    .float-btn { padding: 11px 10px; border-radius: 10px; text-align: center; font-weight: 800; font-size: 13px; }
+    /* Floating Bottom Bar */
+    .float-bar {
+      position: fixed; bottom: 0; left: 50%; transform: translateX(-50%);
+      width: 100%; max-width: 560px;
+      background: rgba(4, 33, 26, 0.97);
+      padding: 10px 12px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+      z-index: 200; border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .float-btn {
+      padding: 12px 10px; border-radius: 10px;
+      text-align: center; font-weight: 800; font-size: 14px;
+    }
   </style>
 </head>
 <body>
-  <div class="container">
-    <div class="topbar">
+  <div class="app">
+    <!-- Header -->
+    <header class="topbar">
       <div class="brand">
-        <div class="brand-dot">T</div>
+        <div class="brand-icon">T</div>
         <span>TaxiXanhDongThap</span>
       </div>
       <div class="top-actions">
         <a class="btn-mini btn-mini-zalo" href="https://zalo.me/0935084804" target="_blank" rel="noopener">Zalo</a>
         <a class="btn-mini btn-mini-call" href="tel:0935084804">0935 084 804</a>
       </div>
-    </div>
+    </header>
 
-    <div class="hero">
-      <div class="badge">● Cao Lãnh, Đồng Tháp & đi các tỉnh - 24/7</div>
-      <div class="brand-label">TAXIXANHDONGTHAP</div>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="status-pill"><span class="dot-live"></span> Cao Lãnh, Đồng Tháp &amp; đi các tỉnh – 24/7</div>
+      <div class="brand-kicker">TAXIXANHDONGTHAP</div>
       <h1>Xanh Từng Cây Số – Vững Tâm Mọi Hành Trình</h1>
       <p class="hero-desc">
-        Đưa đón tận nơi tại Cao Lãnh, Đồng Tháp và đi các tỉnh bằng xe đời mới 4 chỗ, 7 chỗ. Riêng xe 16 chỗ chỉ nhận báo giá riêng theo chuyến / hợp đồng (không chạy tính km taxi thường).
+        Đưa đón tận nơi tại Cao Lãnh, Đồng Tháp và đi các tỉnh bằng đội xe đời mới: <strong>Toyota Vios 4 chỗ</strong>, <strong>Mitsubishi Xpander 7 chỗ</strong>, <strong>VinFast Limo Green 7 chỗ</strong>.
+        Riêng xe 16 chỗ chỉ nhận báo giá riêng theo chuyến / hợp đồng (không chạy tính km taxi thường).
       </p>
 
       <div class="cta-stack">
@@ -118,7 +291,7 @@
         <a class="btn-lg btn-zalo" href="https://zalo.me/0935084804" target="_blank" rel="noopener">💬 Zalo báo giá 24/7</a>
       </div>
 
-      <div class="grid-2">
+      <div class="feat-grid">
         <div class="feat">
           <strong>Xe sạch, đời mới</strong>
           <span>Bảo dưỡng định kỳ, máy lạnh mát sâu.</span>
@@ -129,23 +302,24 @@
         </div>
         <div class="feat">
           <strong>Cước phí minh bạch</strong>
-          <span>Ước tính rõ trước khi khởi hành.</span>
+          <span>Báo giá rõ trước khi khởi hành.</span>
         </div>
         <div class="feat">
           <strong>Tài xế bản địa</strong>
           <span>Rành đường miền Tây &amp; TP.HCM.</span>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="card-wrap">
-      <div class="calc-card">
-        <div class="calc-head">
+    <!-- Fare Calculator -->
+    <section class="section" id="tinh-gia">
+      <div class="card">
+        <div class="card-head">
           <div>
             <h2>Tính Giá Cước Nhanh</h2>
             <p>Chọn dòng xe và số km để xem chi tiết cước</p>
           </div>
-          <span class="pill-selected" id="selectedLabel">Xe 4 Chỗ</span>
+          <span class="pill-badge" id="selectedLabel">Xe 4 Chỗ</span>
         </div>
 
         <div class="car-grid">
@@ -192,18 +366,151 @@
             <div class="res-price" id="totalPrice">679.000đ</div>
           </div>
           <div class="res-detail" id="priceDetail"></div>
-          <a class="btn-lg btn-call" href="tel:0935084804" id="bookBtn">📞 Xác nhận đặt chuyến: 0935 084 804</a>
+          <a class="btn-lg btn-call" href="tel:0935084804">📞 Đặt chuyến ngay: 0935 084 804</a>
         </div>
-        <p class="note">* Giá trên chưa bao gồm phí cao tốc, trạm BOT và bến bãi (nếu có).</p>
+        <p class="note">* Giá trên chưa bao gồm phí cao tốc, trạm thu phí BOT và bến bãi (nếu có).</p>
       </div>
-    </div>
+    </section>
 
-    <div class="footer">
+    <!-- ĐỘI XE: VINFAST LIMO GREEN, MITSUBISHI XPANDER, TOYOTA VIOS -->
+    <section class="section" id="doi-xe">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Đội Xe Phục Vụ Cao Lãnh – Đồng Tháp</h2>
+            <p>Xe đời mới, không mùi, đón tận nơi đúng giờ</p>
+          </div>
+          <span class="pill-badge">4 • 7 • 16 Chỗ</span>
+        </div>
+
+        <div class="fleet-list">
+          <!-- 1. VinFast Limo Green 7 Chỗ -->
+          <div class="fleet-card">
+            <div class="fleet-media">
+              <!-- Thay link ảnh thật của bạn vào thuộc tính src="..." bên dưới -->
+              <img
+                src="https://via.placeholder.com/800x450/073026/f5b301?text=VINFAST+LIMO+GREEN+7+CHO"
+                alt="VinFast Limo Green 7 Chỗ TaxiXanhDongThap"
+                loading="lazy"
+              />
+              <span class="fleet-badge">Xe Điện 7 Chỗ • Êm Ái</span>
+            </div>
+            <div class="fleet-body">
+              <div class="fleet-title">
+                <h3>VinFast Limo Green 7 Chỗ</h3>
+                <span class="fleet-price">18.000đ/km</span>
+              </div>
+              <p class="fleet-desc">Không gian rộng rãi, chạy êm không tiếng ồn, không mùi xăng. Lý tưởng đưa đón sân bay, đi tỉnh, gia đình có trẻ nhỏ.</p>
+              <div class="fleet-actions">
+                <a class="btn-sm btn-call" href="tel:0935084804">📞 Đặt Limo</a>
+                <a class="btn-sm btn-zalo" href="https://zalo.me/0935084804" target="_blank" rel="noopener">💬 Báo giá Zalo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Mitsubishi Xpander 7 Chỗ -->
+          <div class="fleet-card">
+            <div class="fleet-media">
+              <!-- Thay link ảnh thật của bạn vào thuộc tính src="..." bên dưới -->
+              <img
+                src="https://via.placeholder.com/800x450/0b4a39/ffffff?text=MITSUBISHI+XPANDER+7+CHO"
+                alt="Mitsubishi Xpander 7 Chỗ TaxiXanhDongThap"
+                loading="lazy"
+              />
+              <span class="fleet-badge">MPV 7 Chỗ • Rộng Rãi</span>
+            </div>
+            <div class="fleet-body">
+              <div class="fleet-title">
+                <h3>Mitsubishi Xpander 7 Chỗ</h3>
+                <span class="fleet-price">18.000đ/km</span>
+              </div>
+              <p class="fleet-desc">Gầm cao thoáng mát, cốp rộng chứa nhiều hành lý. Phù hợp đi nhóm 5–7 người, du lịch miền Tây, đi khám bệnh TP.HCM.</p>
+              <div class="fleet-actions">
+                <a class="btn-sm btn-call" href="tel:0935084804">📞 Đặt Xpander</a>
+                <a class="btn-sm btn-zalo" href="https://zalo.me/0935084804" target="_blank" rel="noopener">💬 Báo giá Zalo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Toyota Vios 4 Chỗ -->
+          <div class="fleet-card">
+            <div class="fleet-media">
+              <!-- Thay link ảnh thật của bạn vào thuộc tính src="..." bên dưới -->
+              <img
+                src="https://via.placeholder.com/800x450/073026/7ef5af?text=TOYOTA+VIOS+4+CHO"
+                alt="Toyota Vios 4 Chỗ TaxiXanhDongThap"
+                loading="lazy"
+              />
+              <span class="fleet-badge">Sedan 4 Chỗ • Tiết Kiệm</span>
+            </div>
+            <div class="fleet-body">
+              <div class="fleet-title">
+                <h3>Toyota Vios 4 Chỗ</h3>
+                <span class="fleet-price">15.000đ/km</span>
+              </div>
+              <p class="fleet-desc">Xe sạch đẹp, máy lạnh mát sâu, di chuyển linh hoạt trong nội ô Cao Lãnh và các tuyến liên tỉnh tiết kiệm chi phí.</p>
+              <div class="fleet-actions">
+                <a class="btn-sm btn-call" href="tel:0935084804">📞 Đặt Vios</a>
+                <a class="btn-sm btn-zalo" href="https://zalo.me/0935084804" target="_blank" rel="noopener">💬 Báo giá Zalo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Routes -->
+    <section class="section">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Tuyến Đường &amp; Khu Vực Phục Vụ</h2>
+            <p>Đưa đón tận nhà nhanh chóng, hỗ trợ 24/7</p>
+          </div>
+        </div>
+        <div class="route-list">
+          <div class="route-item">
+            <strong>Cao Lãnh ⇄ TP.HCM</strong>
+            <span>Đưa đón tận nơi, khám bệnh</span>
+          </div>
+          <div class="route-item">
+            <strong>Cao Lãnh ⇄ Tân Sơn Nhất</strong>
+            <span>Đón tiễn sân bay đúng giờ</span>
+          </div>
+          <div class="route-item">
+            <strong>Cao Lãnh ⇄ Cần Thơ</strong>
+            <span>Đi về trong ngày, giá ưu đãi</span>
+          </div>
+          <div class="route-item">
+            <strong>Tour Du Lịch Địa Phương</strong>
+            <span>Gáo Giồng, Xẻo Quýt, các tỉnh</span>
+          </div>
+        </div>
+        <div class="area-chips">
+          <span class="area-chip">TP. Cao Lãnh</span>
+          <span class="area-chip">Huyện Cao Lãnh</span>
+          <span class="area-chip">Mỹ Thọ</span>
+          <span class="area-chip">Mỹ Trà</span>
+          <span class="area-chip">Ba Sao</span>
+          <span class="area-chip">Gáo Giồng</span>
+          <span class="area-chip">Mỹ Hiệp</span>
+          <span class="area-chip">Bình Hàng Trung</span>
+          <span class="area-chip">Bình Hàng Tây</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
       <div><strong>TaxiXanhDongThap</strong> – Phục vụ 24/7 tại Cao Lãnh, Đồng Tháp</div>
-      <div>Hotline: <a href="tel:0935084804">0935 084 804</a> | Zalo: <a href="https://zalo.me/0935084804" target="_blank" rel="noopener">0935 084 804</a></div>
-    </div>
+      <div style="margin-top: 4px;">
+        Hotline: <a href="tel:0935084804">0935 084 804</a> &nbsp;|&nbsp;
+        Zalo: <a href="https://zalo.me/0935084804" target="_blank" rel="noopener">0935 084 804</a>
+      </div>
+    </footer>
   </div>
 
+  <!-- Floating Bar -->
   <div class="float-bar">
     <a class="float-btn btn-call" href="tel:0935084804">📞 0935 084 804</a>
     <a class="float-btn btn-zalo" href="https://zalo.me/0935084804" target="_blank" rel="noopener">💬 Nhắn Zalo</a>
@@ -212,7 +519,6 @@
   <script>
     let currentType = 'car4';
     let currentTrip = 1;
-    let currentKm = 50;
 
     const kmInput = document.getElementById('kmInput');
     const kmRange = document.getElementById('kmRange');
@@ -228,14 +534,14 @@
         selectedLabelEl.textContent = 'Xe 16 Chỗ';
         distanceControls.style.display = 'none';
         totalPriceEl.textContent = 'Báo giá riêng';
-        priceDetailEl.innerHTML = '✓ Xe 16 chỗ chuyên hợp đồng, du lịch, cưới hỏi.<br>✓ Vui lòng gọi <strong>0935 084 804</strong> hoặc nhắn Zalo để nhận giá tốt nhất.';
+        priceDetailEl.innerHTML = '✓ Xe 16 chỗ chuyên hợp đồng, du lịch, cưới hỏi.<br>✓ Gọi <strong>0935 084 804</strong> hoặc nhắn Zalo để nhận báo giá tốt nhất.';
         return;
       }
 
       distanceControls.style.display = 'block';
       const km = Math.max(1, parseInt(kmInput.value, 10) || 1);
       let baseFare = 0;
-      let lines = [];
+      const lines = [];
 
       if (currentType === 'car4') {
         selectedLabelEl.textContent = 'Xe 4 Chỗ';
@@ -310,9 +616,9 @@
       btn.addEventListener('click', () => {
         document.querySelectorAll('.km-chip').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
-        currentKm = parseInt(btn.dataset.km, 10);
-        kmInput.value = currentKm;
-        kmRange.value = Math.min(300, currentKm);
+        const kmVal = parseInt(btn.dataset.km, 10);
+        kmInput.value = kmVal;
+        kmRange.value = Math.min(300, kmVal);
         calc();
       });
     });
