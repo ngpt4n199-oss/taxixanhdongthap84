@@ -26,7 +26,7 @@
         header { background: rgba(13, 15, 20, 0.95); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; backdrop-filter: blur(8px); }
         .nav { display: flex; justify-content: space-between; align-items: center; height: 68px; }
         .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; color: var(--gold); letter-spacing: 0.5px; }
-        .brand img { height: 40px; width: 40px; border-radius: 8px; object-fit: cover; border: 1px solid var(--gold); }
+        .brand-mark { width: 38px; height: 38px; border-radius: 9px; background: var(--gold); color: #000; display: grid; place-items: center; font-weight: 900; font-size: 16px; }
         .nav-links { display: flex; gap: 22px; font-size: 14px; font-weight: 600; color: var(--text); }
         .nav-links a:hover { color: var(--gold); }
         .btn-gold { background: var(--gold); color: #000; padding: 9px 18px; border-radius: 50px; font-weight: 800; font-size: 14px; display: inline-flex; align-items: center; gap: 6px; transition: 0.2s; }
@@ -50,7 +50,7 @@
         .section-title h2 { font-size: 26px; font-weight: 800; color: var(--gold); margin-bottom: 6px; }
         .section-title p { color: var(--muted); font-size: 14px; }
 
-        /* Fleet Cards with Images */
+        /* Fleet Cards */
         .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
         .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
         .card-img { width: 100%; height: 195px; object-fit: cover; background: #1f2430; border-bottom: 1px solid var(--border); }
@@ -122,7 +122,7 @@
     <header>
         <div class="container nav">
             <a href="#" class="brand">
-                <img src="logo.png" alt="Logo Taxi Anzen" onerror="this.style.display='none'">
+                <span class="brand-mark">AZ</span>
                 <span>TAXI ANZEN</span>
             </a>
             <nav class="nav-links">
@@ -148,7 +148,7 @@
                 </div>
             </div>
             <div class="hero-img-wrap">
-                <img src="xe4.png" alt="Xe 4 chỗ Taxi Anzen Toyota Vios màu trắng" onerror="this.onerror=null;this.src='https://placehold.co/600x360/161922/f5b921?text=Taxi+Anzen+-+Xe+4+Cho';">
+                <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=80" alt="Xe sedan 4 chỗ đưa đón Taxi Anzen">
             </div>
         </div>
     </section>
@@ -157,11 +157,11 @@
         <div class="container">
             <div class="section-title">
                 <h2>Đội Xe Phục Vụ</h2>
-                <p>Hình ảnh thực tế các dòng xe 4 chỗ, 7 chỗ và hợp đồng 16 chỗ luôn sẵn sàng phục vụ</p>
+                <p>Các dòng xe 4 chỗ, 7 chỗ và hợp đồng 16 chỗ luôn sẵn sàng phục vụ</p>
             </div>
             <div class="grid-3">
                 <div class="card">
-                    <img src="xe4.png" alt="Xe 4 chỗ Taxi Anzen" class="card-img" onerror="this.onerror=null;this.src='https://placehold.co/600x380/161922/f5b921?text=Xe+4+Cho+(Vios,+City,+VF5)';">
+                    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80" alt="Xe 4 chỗ Taxi Anzen" class="card-img">
                     <div class="card-body">
                         <h3>Xe 4 Chỗ</h3>
                         <p>Các dòng Toyota Vios, Honda City, VinFast VF5 sạch sẽ, êm ái. Phù hợp đi cá nhân, gia đình nhỏ, đi làm hoặc đi sân bay.</p>
@@ -170,7 +170,7 @@
                 </div>
 
                 <div class="card">
-                    <img src="xe7.png" alt="Xe 7 chỗ Taxi Anzen" class="card-img" onerror="this.onerror=null;this.src='https://placehold.co/600x380/161922/f5b921?text=Xe+7+Cho+(Xpander,+Innova)';">
+                    <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80" alt="Xe 7 chỗ Taxi Anzen" class="card-img">
                     <div class="card-body">
                         <h3>Xe 7 Chỗ</h3>
                         <p>Các dòng Mitsubishi Xpander, Toyota Innova, Limo Green rộng rãi, cốp lớn thoải mái hành lý cho nhóm 4–6 người.</p>
@@ -179,7 +179,7 @@
                 </div>
 
                 <div class="card">
-                    <img src="xe16.png" alt="Xe 16 chỗ hợp đồng Taxi Anzen" class="card-img" onerror="this.onerror=null;this.src='https://placehold.co/600x380/161922/f5b921?text=Xe+16+Cho+Hop+Dong';">
+                    <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80" alt="Xe 16 chỗ hợp đồng Taxi Anzen" class="card-img">
                     <div class="card-body">
                         <h3>Xe 16 Chỗ (Hợp Đồng)</h3>
                         <p>Chuyên phục vụ hợp đồng du lịch, cưới hỏi, đưa đón đoàn đi tỉnh. Không chạy đồng hồ taxi, báo giá trọn gói tốt nhất.</p>
@@ -197,7 +197,7 @@
                 <p>Không gian thoáng mát, vệ sinh kỹ trước mỗi chuyến đi</p>
             </div>
             <div class="interior-grid">
-                <img src="noithat.png" alt="Nội thất xe Taxi Anzen sạch sẽ" class="interior-img" onerror="this.onerror=null;this.src='https://placehold.co/640x380/161922/f5b921?text=Noi+That+Xe+Sach+Se+-+Taxi+Anzen';">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80" alt="Nội thất xe sạch sẽ Taxi Anzen" class="interior-img">
                 <ul class="feature-list">
                     <li><strong>Báo giá trước khi đi:</strong> Thông báo cước phí rõ ràng qua điện thoại hoặc Zalo trước khi tài xế xuất phát.</li>
                     <li><strong>Điều hòa mát mẻ, không mùi:</strong> Xe được dọn dẹp vệ sinh và bảo dưỡng định kỳ để khách hàng thoải mái nhất.</li>
